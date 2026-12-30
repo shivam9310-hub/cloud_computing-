@@ -158,7 +158,7 @@ async function saveScenario() {
             Smart Cloud Service & Cost Advisor
           </p>
           <p className="mt-2 text-sm text-indigo-300">
-            ABES Cloud Hackathon 2026 | Shagun Singh
+            ABES Cloud Hackathon 2026 | Shivam
           </p>
         </div>
       </header>
@@ -406,7 +406,7 @@ async function saveScenario() {
         )}
 
         <footer className="pb-6 text-center text-sm text-slate-500">
-          CloudWise | Problem 2 | Roll No. : 2503201001048
+          CloudWise | Problem 2 | Roll No. : 2500320101078
         </footer>
       </div>
     </main>
